@@ -2,7 +2,7 @@
 
 This draft contains 51 existing Sjónabók grids. The chart ledger contains 18 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-martin1599/)
+- [Browse and download TXT grids](https://sjonabok.github.io/data-martin1599/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/martin1599schonloc)
 
