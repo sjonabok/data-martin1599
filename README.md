@@ -11,3 +11,14 @@ The [source page ledger](books/images.csv) records how to find each scanned page
 38 white-line counted plates (odd images n11 to n85), many with two designs and captions; read with the local-grid reader, every dark block on the page. Includes figurative bands (stags, hunters, eagles).
 
 The historical designs are public domain. This repository includes the extracted grids and links to the scans. See the [catalogue record](metadata/catalogue.json) for scan terms.
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
