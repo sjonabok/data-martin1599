@@ -6,7 +6,7 @@ This draft contains 51 existing Sjónabók grids. The chart ledger contains 18 e
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/martin1599schonloc)
 
-The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
+The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/digitiser/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
 
 38 white-line counted plates (odd images n11 to n85), many with two designs and captions; read with the local-grid reader, every dark block on the page. Includes figurative bands (stags, hunters, eagles).
 
